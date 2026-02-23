@@ -1,0 +1,9 @@
+TENNIS SERVE ANGLE ANALYSIS
+==================================================
+
+shoulder_angle: 158.42°
+elbow_angle: 176.30°
+wrist_angle: 138.49°
+hip_rotation: 28.96°
+knee_angle: 156.34°
+trunk_lean: 11.95°
